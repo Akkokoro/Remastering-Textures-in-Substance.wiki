@@ -6,7 +6,7 @@
 
 This is a wiki created for [The Monster Hunter World Modding Discord](https://discord.gg/gJwMdhK).
 
-Our goal is helping artists recreating In game Monsters Texturing.
+Our goal is helping artists recreating In game Monsters Texturing using Substance Painter.
 
 You can go back to our Wiki [Home Page Here](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki).
 
