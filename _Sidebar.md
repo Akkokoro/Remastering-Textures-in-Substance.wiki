@@ -6,6 +6,11 @@
   * [Analisis of Glavenus Materials](https://github.com/Akkokoro/Remastering-Textures-in-Substance/wiki/Analisis-of-Glavenus-Materials)
   * [Coloring Glavenus Weapons](https://github.com/Akkokoro/Remastering-Textures-in-Substance/wiki/Coloring-Glavenus-Weapons)
   * [Creating the Height Map](https://github.com/Akkokoro/Remastering-Textures-in-Substance/wiki/Creating-the-Height-Map)
+  * [Drawing the Emission Map](https://github.com/Akkokoro/Remastering-Textures-in-Substance/wiki/Creating-the-Height-Map)
+  * [Glaverno Materials](https://github.com/Akkokoro/Remastering-Textures-in-Substance/wiki/Creating-the-Height-Map)
+  * [Materials for World](https://github.com/Akkokoro/Remastering-Textures-in-Substance/wiki/Creating-the-Height-Map)
+
+
 </details>
 
 
