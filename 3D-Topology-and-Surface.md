@@ -24,5 +24,5 @@ In this Tutorial we will be working with 2 Glavenus Egg models prepared for text
 Download the 3D model [Glavenus Egg](https://github.com/Akkokoro/Remastering-Textures-in-Substance/raw/master/Glavenus%20Egg.rar)
 
 
-Continue the Tutorial on [Part 2](hhttps://github.com/Akkokoro/Remastering-Textures-in-Substance/wiki/Analysis-of-Glavenus-Materials)
+Continue the Tutorial on [Part 2](https://github.com/Akkokoro/Remastering-Textures-in-Substance/wiki/Analysis-of-Glavenus-Materials)
 
