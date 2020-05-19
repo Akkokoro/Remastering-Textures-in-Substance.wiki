@@ -25,4 +25,3 @@ Download the 3D model [Glavenus Egg](https://github.com/Akkokoro/Remastering-Tex
 
 Continue the Tutorial on [Part 2](hhttps://github.com/Akkokoro/Remastering-Textures-in-Substance/wiki/Analysis-of-Glavenus-Materials)
 
-
