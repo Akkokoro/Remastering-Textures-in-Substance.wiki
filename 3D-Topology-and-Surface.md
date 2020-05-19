@@ -13,3 +13,12 @@ This is very important to know even if the model surface was not prepared for it
 <p align="center">
 Picture of one of the original Glavenus Switch Axe pieces from MHW.
 </p>
+
+In this Tutorial we will be working with 2 Glavenus Egg models prepared for texturing. One of them has better 3D model details, the other one is simplified.
+
+
+![](https://cdn.discordapp.com/attachments/711622886812811284/712089998190444564/Glavenus_Egg_Surface.png)
+
+Download the 3D model [Glavenus Egg](https://github.com/Akkokoro/Remastering-Textures-in-Substance/raw/master/Glavenus%20Egg.rar)
+
+
