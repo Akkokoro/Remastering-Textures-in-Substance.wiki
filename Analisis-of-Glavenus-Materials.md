@@ -2,9 +2,9 @@
 
 Glavenus Materials on Texturing follows the next rules:
 
-* The closer to the Edge of the spikes will have higher Metallic values and less Roughness.
+* The closer to the Edge of the spikes, blue paint will have higher Metallic values and less Roughness.
 * Edges will always reach 100% Metallic Value.
-* The closer to the center of the scales will have more Roughness and less Metallic Values.
+* The closer to the center of the scales, red paint will have more Roughness and less Metallic Values.
 * All Metallic Values will never go below 35%.
 * All Roughness Values will never go below 23%.
 * The maximum Roughness Value will be of 80% and will ONLY apply on the Height Map Brush Thin lines strokes.
