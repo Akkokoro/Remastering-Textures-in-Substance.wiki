@@ -7,7 +7,7 @@
   <summary>Glavenus Weapons Texturing</summary>
 
   * [3D Topology and Surface](https://github.com/Akkokoro/Remastering-Textures-in-Substance/wiki/3D-Topology-and-Surface)
-  * [Analysis of Glavenus Materials](https://github.com/Akkokoro/Remastering-Textures-in-Substance/wiki/Analisis-of-Glavenus-Materials)
+  * [Analysis of Glavenus Materials](https://github.com/Akkokoro/Remastering-Textures-in-Substance/wiki/Analysis-of-Glavenus-Materials)
   * [Coloring Glavenus Weapons](https://github.com/Akkokoro/Remastering-Textures-in-Substance/wiki/Coloring-Glavenus-Weapons)
   * [Creating the Height Map](https://github.com/Akkokoro/Remastering-Textures-in-Substance/wiki/Creating-the-Height-Map)
   * [Drawing the Emission Map](https://github.com/Akkokoro/Remastering-Textures-in-Substance/wiki/Creating-the-Height-Map)
