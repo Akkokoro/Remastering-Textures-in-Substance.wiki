@@ -6,5 +6,5 @@ Glavenus Materials on Texturing follows the next rules:
 * Edges will always reach 100% Metallic Value.
 * The closer to the center of the scales will have more Roughness and less Metallic Values.
 * All Metallic Values will never go below 35%.
-* All Roughness Value will never go below 23%.
+* All Roughness Values will never go below 23%.
 * The maximum Roughness Value will be of 80% and will ONLY apply on the Normal Thin lines strokes.
