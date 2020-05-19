@@ -18,3 +18,7 @@ Height Map is divided by 5 Layers.
 
 [![MHW Modding Tutorials - Glavenus Height Map Part 2](https://cdn.discordapp.com/attachments/711622886812811284/712398130485657672/unknown.png)](https://www.youtube.com/watch?v=uV0u45gkgVM "MHW Modding Tutorials - Glavenus Height Map Part 2")
 
+### MHW Modding Tutorials - Glavenus Height Map Finished
+
+[![MHW Modding Tutorials - Glavenus Height Map Finished](https://cdn.discordapp.com/attachments/711622886812811284/712399390651973693/unknown.png)](https://www.youtube.com/watch?v=SntJVjiqTtA "MHW Modding Tutorials - Glavenus Height Map Finished")
+
