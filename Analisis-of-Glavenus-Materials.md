@@ -8,3 +8,9 @@ Glavenus Materials on Texturing follows the next rules:
 * All Metallic Values will never go below 35%.
 * All Roughness Values will never go below 23%.
 * The maximum Roughness Value will be of 80% and will ONLY apply on the Height Map Brush Thin lines strokes.
+
+<p align="center">
+
+![](https://cdn.discordapp.com/attachments/711622886812811284/712117824767656026/MHW_Glavenus_Color_Palette.png)
+
+</p>
