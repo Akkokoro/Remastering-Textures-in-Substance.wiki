@@ -1,4 +1,4 @@
-# [MHW Texturing Home](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki)
+# [MHW Texturing Home](https://github.com/Akkokoro/Remastering-Textures-in-Substance/wiki)
 
 # [MHW Modding Home](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki)
 
