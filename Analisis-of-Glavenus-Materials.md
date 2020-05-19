@@ -9,6 +9,7 @@ Glavenus Materials on Texturing follows the next rules:
 * All Roughness Values will never go below 23%.
 * The maximum Roughness Value will be of 80% and will ONLY apply on the Height Map Brush Thin lines strokes.
 * The Height Map scratches have shadows drawn on the Base Color Layer.
+* If two big horns are too close one to each other they form a path of blue colored thick shells in between.
 
 <p align="center">
 
