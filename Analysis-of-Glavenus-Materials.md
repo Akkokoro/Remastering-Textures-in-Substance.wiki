@@ -13,6 +13,15 @@ Glavenus Materials on Texturing follows the next rules:
 
 <p align="center">
 
+**Main Color Palette**
+You can pick different colors from this palette depending on how bright you want your weapon to look.
+
 ![](https://cdn.discordapp.com/attachments/711622886812811284/712117824767656026/MHW_Glavenus_Color_Palette.png)
 
+
+
+![](https://cdn.discordapp.com/attachments/711622886812811284/712359433640083497/SubstanceMaterials.png)
+
 </p>
+
+Continue the Tutorial on [Part 3](https://github.com/Akkokoro/Remastering-Textures-in-Substance/wiki/Coloring-Glavenus-Weapons)
