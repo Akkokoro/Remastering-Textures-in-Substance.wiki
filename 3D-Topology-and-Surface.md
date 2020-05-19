@@ -1,3 +1,5 @@
+# Part 1 - 3D Topology and Surface
+
 One of the most important things to note in our project is the Topology.
 Glavenus Surface consist on waves of scales spreading towards the horns only.
 The Direction of these scales should not matter as long as the Spikes follow a similar direction, the scales direction will rotate when there are multiple spikes around the area. 
@@ -20,5 +22,7 @@ In this Tutorial we will be working with 2 Glavenus Egg models prepared for text
 ![](https://cdn.discordapp.com/attachments/711622886812811284/712089998190444564/Glavenus_Egg_Surface.png)
 
 Download the 3D model [Glavenus Egg](https://github.com/Akkokoro/Remastering-Textures-in-Substance/raw/master/Glavenus%20Egg.rar)
+
+Continue the Tutorial on [Part 2](https://github.com/Akkokoro/Remastering-Textures-in-Substance/wiki/Analisis-of-Glavenus-Materials)
 
 
