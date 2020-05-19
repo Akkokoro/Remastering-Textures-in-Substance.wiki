@@ -1,4 +1,6 @@
-# [Home](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki)
+# [MHW Texturing Home](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki)
+
+# [MHW Modding Home](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki)
 
 # Glavenus Weapons Texturing:
 <details>
