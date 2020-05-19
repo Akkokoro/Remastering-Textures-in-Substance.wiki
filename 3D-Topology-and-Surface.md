@@ -7,3 +7,9 @@ The spikes will not match the Scales direction in special cases (non spherical d
 ![](https://cdn.discordapp.com/attachments/711622886812811284/712099762442076190/Material_Arrangement.png)
 
 This is very important to know even if the model surface was not prepared for it. Since **painting the Mesh following this rule will still give very nice results.**
+
+
+![](https://cdn.discordapp.com/attachments/711622886812811284/712089996655329320/SpikesTopo1.png)
+<p align="center">
+Picture of one of the original Glavenus Switch Axe pieces from MHW.
+</p>
