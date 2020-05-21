@@ -1,4 +1,4 @@
-# Part 2 - Analisis of Glavenus Materials
+# Part 2 - Analysis of Glavenus Materials
 
 Glavenus Materials on Texturing follows the next rules:
 
